@@ -4,9 +4,12 @@
 
 * [Intro](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki)
 
-### Iterations
+### Planning of the project
 
-* [Iteration 0 - create wiki pages first xd]
+* [Planification]
+
+### Iterations done
+
 * [Iteration 1]
 * [Iteration 2]
 * [Iteration 3]
