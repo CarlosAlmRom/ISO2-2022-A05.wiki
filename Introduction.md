@@ -4,6 +4,6 @@ In this Wiki you can find the info to the iterations that will take place in the
 
 ## Meetings ##
 
-Information about any of the meetings held can be found [here](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/meetings)
+Information about any of the meetings held can be found [here](https://github.com/CarlosAlmRom/ISO2-2022-A05/tree/meetings)
 
 
