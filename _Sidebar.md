@@ -2,7 +2,7 @@
 
 ### Introduction
 
-* [Intro](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki)
+* [Intro](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Introduction)
 
 ### Planning of the project
 
