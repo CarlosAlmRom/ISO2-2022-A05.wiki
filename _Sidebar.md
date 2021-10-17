@@ -21,5 +21,9 @@
 * Testing
 * Aspects to improve
 
+### Meetings
+
+* [Information](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Meetings)
+
 
 
