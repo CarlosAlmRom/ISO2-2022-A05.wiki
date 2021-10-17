@@ -21,9 +21,5 @@
 * Testing
 * Aspects to improve
 
-### Valorations
-
-* Personal Opinion
-
 
 
