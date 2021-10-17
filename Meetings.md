@@ -25,11 +25,10 @@ functional requirements and actors of our system, as shown below:
     - If there is a pandemic warning, a vaccination campaign will be launched
     - Vaccination's schedules need access to the citizen's personal information
 
-### Possible Actors
+### Possible actors
 
     - Patients, because they could be in the need of giving their information in a certain moment
     - SESCAM employee, concretely, a part of the management team
     
-    As secondary actors, we have the **SESCAM's user DB**, that gives information about a person registered on SS
+    As secondary actors, we have the **SESCAM's user DB**, that gives info about people registered on SS
 
-A
