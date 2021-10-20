@@ -33,11 +33,11 @@ functional requirements and actors of our system, as shown below:
 # 19th October - 2nd Meeting
 
 In this meeting we decided to split into pairs. The reason is to extract in a separate way the possible requirements, and
-in next meeting, put in common all of them, to get a higher amount of them rather than extracting it with all the group.
-This is because the requirements extracted until now may not be enough for the client. With this way, we think we could
-get more.
+in next meeting, put in common all of them, to get a **higher amount** of them rather than extracting it with all the group.
+This is because the requirements extracted until now may not be enough for the client. With this way, **we think we could
+get more.**
 
-Also, we had a talk about the RADIT model, as a possible way of managing our project. We decided we would follow it since it 
+Also, we had a talk about the **RADIT model, as a possible way of managing our project**. We decided we would follow it since it 
 allows to each pair to work in whatever stage we have to: for example one pair could have already done the Requirements, so
 they could work on Analysis of those requirements defined, when for example, another pair has some requirements left, 
-so they are in Requirements stage. With this, we can work on several stages efficiently.
+so they are in Requirements stage. With this, **we can work on several stages efficiently.**
