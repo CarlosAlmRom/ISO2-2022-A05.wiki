@@ -12,5 +12,5 @@ In this Wiki you will find the info to the iterations that will take place in th
 
 ## Meetings ##
 
-Information about the meetings held can be found [here](https://github.com/CarlosAlmRom/ISO2-2022-A05/tree/wiki/meetings)
+Information about the meetings held can be found [here](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Meetings)
 
