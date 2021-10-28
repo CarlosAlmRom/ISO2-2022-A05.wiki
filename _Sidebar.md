@@ -6,7 +6,7 @@
 
 ### Planning of the project
 
-* [Planification - Iteration 0]()
+* [Planification - Iteration 0](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification)
 
 ### Iterations done
 
