@@ -26,12 +26,12 @@ As agreed on the 3rd meeting (25th October), we set the planification of the pro
 ## Schedules and costs
 
 The estimated amount of hours to develop both client/server applications is as follows:
+   
+   ### Client
+![](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/resources/Estimations%20Server%20App.png)
 
-    ### Client
-    ![](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/resources/Estimations%20Client%20App.png)
-    
-    ### Server
-    ![](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/resources/Estimations%20Server%20App.png)
+   ### Server
+![](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/resources/Estimations%20Server%20App.png)
 
 
     
