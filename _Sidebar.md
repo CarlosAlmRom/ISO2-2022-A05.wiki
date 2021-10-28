@@ -6,7 +6,7 @@
 
 ### Planning of the project
 
-* [Planification]
+* [Planification - Iteration 0]
 
 ### Iterations done
 
