@@ -1,5 +1,7 @@
 # Planification of the project
 
+## A brief remainder
+
 As agreed on the 3rd meeting (25th October), we set the planification of the project, whose main points are below:
 
 * We will follow an **Iterative & Incremental** model based on **RADIT methodology**. This will allow the delivery
@@ -16,11 +18,13 @@ As agreed on the 3rd meeting (25th October), we set the planification of the pro
 
     On Visual Paradigm it would look like this:
 
-    
+    ![](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/resources/Planification%20Diagram.jpg)
 
     To do so, each Use Case will be assigned to **one member of the team**.
     Also, each Use Case will also have a **unique RADIT iteration cycle**.
 
-* 
+## Schedules and costs
+
+
     
 
