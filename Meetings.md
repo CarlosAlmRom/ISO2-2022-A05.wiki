@@ -22,6 +22,7 @@ functional requirements and actors of our system, as shown below:
     - The doses of a vaccine a person has to take will follow WHO's indications
     - If there is a pandemic warning, a vaccination campaign will be launched
     - Vaccination's schedules need access to the citizen's personal information
+    -
 
 ### Possible actors
 
@@ -41,3 +42,19 @@ Also, we had a talk about the **RADIT model, as a possible way of managing our p
 allows to each pair to work in whatever stage we have to: for example one pair could have already done the Requirements, so
 they could work on Analysis of those requirements defined, when for example, another pair has some requirements left, 
 so they are in Requirements stage. With this, **we can work on several stages efficiently.**
+
+# 25th October - 3rd meeting
+
+Today we have fully analized the requirements and we have extracted the Use Cases we are going to develop:
+
+    - Detect Sympthoms
+    - Inform health state
+    - Inform about recent contacts
+    - Register a health awareness campaign
+    - Manage vaccination schedules & campaigns
+    - Generate a set of concrete stats
+
+We also have done the planification of the project, which can be seen [here](PONER ENLACE)
+
+
+
