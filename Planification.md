@@ -20,8 +20,7 @@ As agreed on the 3rd meeting (25th October), we set the planification of the pro
 
     ![](https://github.com/CarlosAlmRom/ISO2-2022-A05/blob/resources/Planification%20Diagram.jpg)
 
-    To do so, each Use Case will be assigned to **one member of the team**.
-    Also, each Use Case will also have a **unique RADIT iteration cycle**.
+    To do so, each Use Case will be assigned to **one member of the team**. This is still to be determined
 
 ## Schedules and costs
 
