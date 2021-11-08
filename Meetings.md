@@ -56,5 +56,9 @@ Today we have fully analized the requirements and we have extracted the Use Case
 
 We also have done the planification of the project, which can be seen [here](PONER ENLACE)
 
+# 2nd November - 4th meeting
 
+In this meeting we have started to work in the planification of the project, we have calculated the ideal hours of works, the ideal date to finish the work and the ideal cost of the project, also we have started a planification of each use case by their own priority, taking into account and UDP model, so we have started to think about the inception, elaboration, construction and transition, and the possibles iterations for each states. 
+
+Finally, we have shared our knowledge about Git, Eclipse and Maven to see how much we have learned and solve doubts about these.
 
