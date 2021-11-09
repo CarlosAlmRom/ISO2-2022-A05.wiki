@@ -3,10 +3,11 @@
 In this meeting the team has set up the environment to work with, including:
 
     - Configuration of Git and how to use it with GitHub
-    - Selection of a concrete IDE for developing the software; it this case, we have chosen VS Code
+    - Selection of a concrete IDE for developing the software; it this case, we have chosen Eclipse since it works with Maven really well
     - Installation and setup of Visual Paradigm 16.2, as the version the whole team will use
     - For the programming language, the team decided to use Java, concretely the 8th version, as the one we will be using
     - In order to develop possible databases, we agreed to use MySQL.
+    - As the project/modules construction, we have chosen Maven, since it is the tool we have learn to use in Lab classes
 
 We also have read the problem several times in order to understand the problem better. Then we obtained the possible 
 functional requirements and actors of our system, as shown below:
@@ -62,3 +63,10 @@ In this meeting we have started to work in the planification of the project, we 
 
 Finally, we have shared our knowledge about Git, Eclipse and Maven to see how much we have learned and solve doubts about these.
 
+# 9th November - 5th meeting
+
+Today we have shared the knowledge about the iteration 1, which is being done at the moment. Carlos was encharged of this. He has been doing the first steps to do the diagrams, which would be uploaded soon. Code is expected to be a bit later but as we have the diagrams it would be an easy task.
+
+Also, we have done an schedule of the meetings to be held, as the team sometimes had some problems to get all together, so we had to change dates and so.
+
+As of today, the planification of the whole project remains the same as we did on November 2nd, and all the team keep on learning the needed tools (Maven, Git). Some members still had problems with Eclipse and Git, but now they seem to be solved. 
