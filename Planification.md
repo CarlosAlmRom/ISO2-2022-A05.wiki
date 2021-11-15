@@ -34,10 +34,7 @@ The estimated amount of hours to develop both client/server applications is as f
 
 Also we have asumed that we have the following team:
 
-* 2 analysts, 90 €/hour each
-* 3 designers, 60 €/hour each
-* 10 implementers, 30 €/hour each
-* 5 Testers, 20 €/hour each
+* For analysts, designers, implementers and testers 12€/hour each, we decide to implement a uniform salary per hour for all the members due to we are going to work in all the parts of the iteration in a similiar way.
 
 As we said to have a 1:1 relationship among iterations, we have 6 of them. The development order is **the one that appears in the schedule tables**. The main reason to have chosen this order and no other is to **not carry dependencies between different Use Cases** in development, because this would make the deliveries **slower than expected**.
 
