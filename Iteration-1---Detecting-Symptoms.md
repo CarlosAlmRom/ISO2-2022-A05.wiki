@@ -1,24 +1,24 @@
 **CLIENT**
 
-## Requirements ##
+## Requirements (3rd November) ##
 
-## Analysis ##
+## Analysis (4th November) ##
 
-## Design ##
+## Design (5th November - 11h November) ##
 
-## Implementation ##
+## Implementation (12th November - 22th November) ##
 
-## Testing ##
+## Testing (23th November - 24th November) ##
 
 
 **SERVER**
 
-## Requirements ##
+## Requirements (3rd November) ##
 
-## Analysis ##
+## Analysis (4th November - 5th November) ##
 
-## Design ##
+## Design (8th November - 12h November) ##
 
-## Implementation ##
+## Implementation (15th November - 22th November) ##
 
-## Testing ##
+## Testing (23th November - 24th November) ##
