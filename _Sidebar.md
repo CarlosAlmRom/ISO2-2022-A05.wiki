@@ -4,22 +4,15 @@
 
 * [Intro](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Home)
 
-### Planning of the project
-
-* [Planification - Iteration 0](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification)
-
 ### Iterations done
 
-* [Iteration 1]
+* [Iteration 0] Planification (https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification)
+* [Iteration 1] Detecting Dymptoms
 * [Iteration 2]
 * [Iteration 3]
 * [Iteration 4]
 * [Iteration 5]
-
-### Testing & Possible improvements
-
-* Testing
-* Aspects to improve
+* [Last Iteration] Integration
 
 ### Meetings
 
