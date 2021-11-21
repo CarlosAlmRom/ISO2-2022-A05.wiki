@@ -1,5 +1,7 @@
 ## **CLIENT** ##
 
+***
+
 ## Requirements (3rd November) ##
 
 ## Analysis (4th November) ##
@@ -12,6 +14,8 @@
 
 
 ## **SERVER** ##
+
+***
 
 ## Requirements (3rd November) ##
 
