@@ -6,8 +6,8 @@
 
 ### Iterations done
 
-* [Iteration 0] Planification (https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification)
-* [Iteration 1] Detecting Dymptoms
+* [Iteration 0 - Planification]  (https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification)
+* [Iteration 1 - Detecting Dymptoms] 
 * [Iteration 2]
 * [Iteration 3]
 * [Iteration 4]
