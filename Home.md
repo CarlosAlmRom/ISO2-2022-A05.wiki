@@ -1,4 +1,4 @@
-In this Wiki you will find the info to the iterations that will take place in the development of the project. The iterations we will be doing will be in the following wiki pages, to make everything easier to understand.
+In this Wiki you will find the info about all the project from the planification, to the iterations that will take place in the development of the project and the meetings done by the group.
 
 ## Members of the group ISO2-2022-A05 :
     
