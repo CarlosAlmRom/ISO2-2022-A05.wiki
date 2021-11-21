@@ -70,3 +70,7 @@ Today we have shared the knowledge about the iteration 1, which is being done at
 Also, we have done an schedule of the meetings to be held, as the team sometimes had some problems to get all together, so we had to change dates and so.
 
 As of today, the planification of the whole project remains the same as we did on November 2nd, and all the team keep on learning the needed tools (Maven, Git). Some members still had problems with Eclipse and Git, but now they seem to be solved. 
+
+# 16th November - 6th meeting
+
+The meeting has been sort, we have talked about how is the project going, we have talked about some clarificatins about the iterations and we have resolved some doubts. The rest of the time we have been working on the theoretical work, which is helping us to better understand this project.
