@@ -14,3 +14,8 @@ In this Wiki you will find the info about all the project from the planification
 
 Information about the meetings held can be found [here](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Meetings)
 
+
+### Self Evaluation
+
+Information about the self evaluation can be found[here](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Self-Evaluation)
+
