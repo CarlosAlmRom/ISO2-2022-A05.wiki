@@ -17,5 +17,9 @@
 
 * [Information](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Meetings)
 
+### Self Evaluation
+
+* [Information](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Self-Evaluation)
+
 
 
