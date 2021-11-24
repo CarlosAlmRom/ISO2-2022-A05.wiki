@@ -46,9 +46,13 @@ Required time: 2 hours and a half.
 ## Implementation (12th November - 22th November) ##
 Realized by Carlos Almodóvar Román and Gonzalo Torres Aparicio.
 
+In the implementation part the majority of the code is generate thanks to the diagram class but part of the code was implemented thinking about the testing, so the Tracker class has methods that return data like int or compare some variables and classes like Person or User predifine variables. Also we have implemented code for the Broker class taking examples from internet and we have added some code to the interfaces classes UI_User and UI_Tracker. Finally the State class is an enumeration class type of Java.
+
 Required time: 4 hours.
 
 ## Testing (23th November - 24th November) ##
 Realized by Antonio Fernando Mateo Francés and Daniel Max Samson Samson.
+
+In the testing phase we have been working with JUnit. We have created three test clases generating some part of the code and after that rewriting that code to implement correct test suites for our classes, the first is the UserTest which test the variables of the class User comparing it to variables that are defined in the class, then is the TrackerTest which test the methods from the class Tracker checking if the return of the method are correct and finally, the PersonTest which test the variables of the class Person in a similar way that UserTest do.
 
 Required time: 3 hours and a half.
