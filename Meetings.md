@@ -74,3 +74,8 @@ As of today, the planification of the whole project remains the same as we did o
 # 16th November - 6th meeting
 
 The meeting has been sort, we have talked about how is the project going, we have talked about some clarificatins about the iterations and we have resolved some doubts. The rest of the time we have been working on the theoretical work, which is helping us to better understand this project.
+
+
+# 23th November - 7th meeting
+
+In this meeting the team have been working with JUnit for the Testing part of the Iteration 1, we have installed the program in all our computers with the same configuration to avoid future errors and we have been working with the test classes to learn how JUnit works, so we have finished the testing of the iteration 1 in the meeting.
