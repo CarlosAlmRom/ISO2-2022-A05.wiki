@@ -36,7 +36,12 @@ Talking about the sequence diagram we designed 3 of them, the first one the menu
 The class diagram and the sequence diagrams are the following:
 
 ![Class Diagram](https://i.ibb.co/p4vCKBj/Class-Diagram.jpg)
+
+If you cannot see well the picture click [here](https://ibb.co/4P8Jrgp)
+
 ![Sequence Diagram](https://i.ibb.co/Trm647n/Sequence-Diagram.png)
+
+If you cannot see well the picture click [here](https://ibb.co/dr94cgQ)
 
 We needed a long time to do this, about 5 hours.
 
