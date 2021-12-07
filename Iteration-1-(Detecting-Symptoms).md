@@ -1,5 +1,5 @@
 ## Requirements (3rd November) ##
-Realized by Carlos Almodóvar Román and Antonio Fernando Mateo Francés.
+Made by Carlos Almodóvar Román and Antonio Fernando Mateo Francés.
 
 The requirements are the following: 
 | Number  | Requirements |
@@ -13,7 +13,7 @@ The requirements are the following:
 Required time: 1 hour.
 
 ## Analysis (4th November) ##
-Realized by Daniel Max Samson Samson and Gonzalo Torres Aparicio.
+Made by Daniel Max Samson Samson and Gonzalo Torres Aparicio.
 
 In the analysis phase we have analized the requirements to get the use case diagram and then we have analyze the possible flow of events for the Alert Contacts Network and for the Detect Infected Person.
 
@@ -25,7 +25,7 @@ The use case diagram and the flow events are the following:
 Required time: 1 hour and a half.
 
 ## Design (5th November - 11th November) ##
-Realized by Alex Gaynetdinov and Álvaro Ruiz Roldán.
+Made by Alex Gaynetdinov and Álvaro Ruiz Roldán.
 
 In the design part we started thinking about how to model the use case diagram to get a class diagram and then we did some sequence diagrams.
 
@@ -44,14 +44,14 @@ The class diagram and the sequence diagrams are the following:
 Required time: 2 hours and a half.
 
 ## Implementation (12th November - 22th November) ##
-Realized by Carlos Almodóvar Román and Gonzalo Torres Aparicio.
+Made by Carlos Almodóvar Román and Gonzalo Torres Aparicio.
 
 In the implementation part the majority of the code is generate thanks to the diagram class but part of the code was implemented thinking about the testing, so the Tracker class has methods that return data like int or compare some variables and classes like Person or User predifine variables. Also we have implemented code for the Broker class taking examples from internet and we have added some code to the interfaces classes UI_User and UI_Tracker. Finally the State class is an enumeration class type of Java.
 
 Required time: 4 hours.
 
 ## Testing (23th November - 24th November) ##
-Realized by Antonio Fernando Mateo Francés and Daniel Max Samson Samson.
+Made by Antonio Fernando Mateo Francés and Daniel Max Samson Samson.
 
 In the testing phase we have been working with JUnit. We have created three test clases generating some part of the code and after that rewriting that code to implement correct test suites for our classes, the first is the UserTest which test the variables of the class User comparing it to variables that are defined in the class, then is the TrackerTest which test the methods from the class Tracker checking if the return of the method are correct and finally, the PersonTest which test the variables of the class Person in a similar way that UserTest do.
 
