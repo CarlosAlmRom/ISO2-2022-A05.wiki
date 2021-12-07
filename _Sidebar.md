@@ -8,7 +8,7 @@
 * [Iteration 0 - Planification](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification)
 * [Iteration 1 - Detecting Symptoms](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-1-(Detecting-Symptoms))
 * [Iteration 2 - Inform Health State](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-2-(Inform-health-state))
-* [Iteration 3 - Resgister Campaign](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-3-(Register-Campaign))
+* [Iteration 3 - Register Campaign](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-3-(Register-Campaign))
 * [Iteration 4 - Make Campaign & Vaccination Schedules](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-4-(Make-Campaign-&-Vaccination-Schedules))
 * [Iteration 5 - Produce Statistics](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-5-(Produce-Statistics))
 * [Last Iteration - Integration](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Integration)
