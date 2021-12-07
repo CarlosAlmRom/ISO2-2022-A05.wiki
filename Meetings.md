@@ -79,3 +79,23 @@ The meeting has been sort, we have talked about how is the project going, we hav
 # 23th November - 7th meeting
 
 In this meeting the team have been working with JUnit for the Testing part of the Iteration 1, we have installed the program in all our computers with the same configuration to avoid future errors and we have been working with the test classes to learn how JUnit works, so we have finished the testing of the iteration 1 in the meeting.
+
+# 5th December - 8th meeting
+
+This meeting has been after the meeting of 06/12/2021 with Professor Ismael. After analyzing with him everything we had done and analyzing the failures that we had and what we needed to implement, we have written down everything we need:
+
+1. Fix the iteration 1 wiki and iteration 2 wiki with some misspellings
+2. Add missing information to iteration 0
+3. Do the pull request for the iterations 1 and 2 
+4. From iteration 3 to the end of the project add all the necessary issues
+5. Give versions and information to all files uploaded or modified later
+
+# 7th December - 9th meeting
+
+In today's meeting all the problems proposed in the previous meeting have been solved:
+
+1. The wiki has been completed with a new version of the [planification](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Planification-2.0.0)
+2. The [iteration 1](https://github.com/CarlosAlmRom/ISO2-2022-A05/pull/2) and [iteration 2](https://github.com/CarlosAlmRom/ISO2-2022-A05/pull/3) pull request have been done.
+3. In the [issue section](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues) now all issues from iterations 3, 4 and 5 appear
+4. We have fixed the misspellings of the wiki.
+5. We have propused a versioning for the files.
