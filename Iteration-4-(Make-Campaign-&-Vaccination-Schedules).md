@@ -15,6 +15,7 @@ Required time: 1 hour and a half
 
 ## Analysis (4th December) ##
 Performed by Antonio Fernando Mateo Francés and Daniel Max Samson Samson.
+
 In the analysis phase we have analysed the requirements to get the use case diagram and then
 we have analysed the possible flow of events for both possible use cases. 
 The use case diagram and the flow events are the following:
