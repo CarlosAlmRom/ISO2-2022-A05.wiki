@@ -30,6 +30,29 @@ Required time: 1 hour.
 
 
 ## Design (6th December) ##
+Made by Alex Gaynetdinov and Álvaro Ruiz Roldán.
+
+In the design part we started thinking about how to model the use case diagram to get a class 
+diagram and then we did the sequence diagram.
+The class diagram has been designed following the multi-layer architecture, so we have
+presentation layer, a domain layer and a persistence layer.
+
+Class Diagram:
+
+![Class Diagram](https://i.ibb.co/Czn6G0P/Imagen5.png)
+
+Link for detailed view [here](https://i.ibb.co/LtMbYMT/Imagen1.png)
+
+In the sequence diagram both use cases are included but they are clearly divided.
+
+Sequence Diagram:
+
+![Sequence Diagram](https://i.ibb.co/r7gsG8X/Imagen6.png)
+
+Link for detailed view [here](https://i.ibb.co/zmt0G4K/Imagen2.png)
+
+Required time: 3 hours.
+
 
 ## Implementation (7th December - 9th December) ##
 
