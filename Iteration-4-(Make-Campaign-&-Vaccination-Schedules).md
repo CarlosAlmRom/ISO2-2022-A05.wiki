@@ -32,6 +32,9 @@ Required time: 1 hour.
 ## Design (6th December) ##
 Made by Alex Gaynetdinov and Álvaro Ruiz Roldán.
 
+Note: the design was uploaded a day prior to the issue deadline, the reason being that it is already
+finished and it will allow more time to develop the implementation.
+
 In the design part we started thinking about how to model the use case diagram to get a class 
 diagram and then we did the sequence diagram.
 The class diagram has been designed following the multi-layer architecture, so we have
