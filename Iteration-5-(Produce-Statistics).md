@@ -16,6 +16,7 @@ Required time: 1 hour.
 
 ## Analysis (9th December) ##
 Performed by Alvaro Ruiz Roldán and Alex Gaynetdinov
+
 In the analysis phase we have analyzed the requirements to reach to a use case diagram for all the production of statistics.
 
 The use case diagram would be as follows:
