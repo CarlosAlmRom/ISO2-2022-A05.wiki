@@ -15,6 +15,13 @@ The requirements for this iteration are the following:
 Required time: 1 hour.
 
 ## Analysis (9th December) ##
+Performed by Alvaro Ruiz Roldán and Alex Gaynetdinov
+In the analysis phase we have analyzed the requirements to reach to a use case diagram for all the production of statistics.
+
+The use case diagram would be as follows:
+
+![Class Diagram](https://i.ibb.co/wcp12nv/Imagen1.png)
+
 
 ## Design (10th December) ##
 
