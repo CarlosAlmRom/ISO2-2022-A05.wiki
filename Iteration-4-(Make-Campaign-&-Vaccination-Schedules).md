@@ -58,5 +58,12 @@ Required time: 3 hours.
 
 
 ## Implementation (7th December - 9th December) ##
+Realized by Carlos Almodóvar Román and Antonio Fernando Mateo Francés.
+
+
+In the implementation phase most of the code is auto generated thanks to the class diagram, but part of the code was implemented thinking about the testing. Also, we have implemented code for the Broker class taking examples from the internet and we have added some code to the interface class UI_SESCAM_Employee. Finally the State class is an enumeration class type of Java.
+
+
+Required time: 3 hours.
 
 ## Testing (10th December) ##
