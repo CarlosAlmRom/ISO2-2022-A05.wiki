@@ -67,3 +67,16 @@ In the implementation phase most of the code is auto generated thanks to the cla
 Required time: 3 hours.
 
 ## Testing (10th December) ##
+Realized by Daniel Max Samson Samson and Gonzalo Torres Aparicio.
+
+Into this phase we have been developing tests cases. We have tested the Campaign class and
+the Schedule class as long as the other classes used for this use case were tested on previous
+iterations. We have tested regarding the most important scenarios, such as introducing
+boundary values, rise of exceptions (inserting an integer when a string was required) and
+a normal value to check that the program works as expected. After some calculations, we have
+got the boundaries for the tests. This are the test description for each class:
+* First test: using an empty string into the methods of the classes
+* Second test: using more than 255 characters into the methods of the classes
+* Third test: using a default value.
+
+Required time: 2 hours and a half.
