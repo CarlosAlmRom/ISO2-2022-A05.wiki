@@ -21,7 +21,7 @@ In the analysis phase we have analyzed the requirements to reach to a use case d
 
 The use case diagram would be as follows:
 
-![Use Case Diagram](https://i.ibb.co/hsRKryx/I5.png)
+![Use Case Diagram](https://i.ibb.co/f0dLZbD/Captura-de-pantalla-2021-12-13-210654.png)
 
 Required time: 1 hour
 
