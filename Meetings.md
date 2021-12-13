@@ -98,4 +98,21 @@ In today's meeting all the problems proposed in the previous meeting have been s
 2. The [iteration 1](https://github.com/CarlosAlmRom/ISO2-2022-A05/pull/2) and [iteration 2](https://github.com/CarlosAlmRom/ISO2-2022-A05/pull/3) pull request have been done.
 3. In the [issue section](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues) now all issues from iterations 3, 4 and 5 appear
 4. We have fixed the misspellings of the wiki.
-5. We have propused a versioning for the files.
+5. We have proposed a versioning for the files.
+
+# 13th December - 10th meeting
+
+First, we have checked that all the issues prepared during the last meeting are close, the merge of the iterations are done and the wiki work is done, you can check in the [closed issues link](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues?q=is%3Aissue+is%3Aclosed).
+
+During this meeting we have been working in fix the pom.xml, fix the general use case diagram, rewrite the wiki due to misspellings and release the Alpha version of the program. All the members of the group have been working together.
+
+Now for the next meeting, the 15th December we have to close the following issues:
+1. Carlos Almodóvar will work in finish the testing of the iteration 1.
+2. Álvaro Ruiz will work in finish the testing of the iteration 2.
+3. Alex Gaynetdinov will work in finish the testing of the iteration 3.
+4. Gonzalo Torres will work in finish the testing of the iteration 4.
+5. Daniel Max Samsón will work in finish the testing of the iteration 5.
+6. Antonio Mateo will upload the Configuration Management and Quality Management wiki.
+7. All the members of the group will upload the Beta version of the program.
+8. Also for the 16th December, for all the members, the final version will be upload.
+You can see the issues in the following [link](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues).
