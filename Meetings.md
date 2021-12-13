@@ -115,4 +115,5 @@ Now for the next meeting, the 15th December we have to close the following issue
 6. Antonio Mateo will upload the Configuration Management and Quality Management wiki.
 7. All the members of the group will upload the Beta version of the program.
 8. Also for the 16th December, for all the members, the final version will be upload.
+
 You can see the issues in the following [link](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues).
