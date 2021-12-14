@@ -30,7 +30,7 @@ Second, we have obtained a list of requirements that will help us in the project
 
 Then, we have created a general use case diagram for the project to recognize the actors and use cases from the statement and requirements, the general use case diagram is the following:
 
-![General use case diagram](https://i.ibb.co/Lx0nfH4/General-use-case-diagram.png)
+![General use case diagram](https://i.ibb.co/QJ3x8JC/general-use-case-diagram.jpg)
 
 Once we have obtained the use cases of the project, we have followed the Unified Development Process, to plan a calendar for the project. The calendar includes 5 iterations, one for each use case.
 
@@ -38,22 +38,22 @@ First, we have decided the priority of each iteration, then we have calculated t
 
 SERVER:
 
-![server table](https://i.ibb.co/h2MM0kp/Server-hours-table.png)
+![server table](https://i.ibb.co/MpC0bbS/Server-hours-table.png)
 
 CLIENT:
 
-![client table](https://i.ibb.co/YpjwHjc/Client-hours-table.png)
+![client table](https://i.ibb.co/BBYgrdB/Client-hours-table.png)
 
 SERVER + CLIENT: 
 
-![Server+client](https://i.ibb.co/JCfx03T/Server-client-hours-table.png)
+![Server+client](https://i.ibb.co/m67qw8D/Server-client-hours-table.png)
 
 
 The prediction of hours for the server are 52.5 hours and for the client are 40 hours, so in total 92,5 hours. In addition, we have decided that the hourly payment is 16€, so the total cost of the project, taking into account that the cost of the iteration 0 is 1000€ and the cost of the last iteration is 2000€, is 5560€.
 
-After that, we have divided the phases in pairs to rotate the members of the group so all the group will work in all the different phases:
+After that, we have divided the phases in pairs to rotate the members of the group so all the group will work in all the different phases and in an equivalent way:
 
-![organitation](https://i.ibb.co/7S8G7LZ/Organization-table.png)
+![organitation](https://i.ibb.co/p1LhZkY/Organization-table.png)
 
 Finally, we have designed a calendar marking all the iterations in different colors and also marking the beginning of each phase:
 
@@ -63,7 +63,9 @@ Finally, we have designed a calendar marking all the iterations in different col
 ![CALENDAR KEY](https://i.ibb.co/swbPqGz/Key.png)
 
 
+To consider:
 
+The one who edits the GitHub page will be Carlos Almodóvar, but he will edit it once it has been agreed with the whole group what to add, modify or delete.
 
 
 
