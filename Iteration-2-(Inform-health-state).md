@@ -20,7 +20,7 @@ In the analysis phase we have analyzed the requirements to get the use case diag
 
 The use case diagram and the flow events are the following:
 
-![Use Case Diagram](https://i.ibb.co/SVBM5ZN/Use-Case-Diagram.png)
+![Use Case Diagram](https://i.ibb.co/b5cTbfb/Use-Case.png)
 ![Flow of Events](https://i.ibb.co/3RM7YQy/Flow-Events.png)
 
 The required time was: 2 hour and a half
