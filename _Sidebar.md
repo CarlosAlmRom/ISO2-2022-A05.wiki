@@ -13,6 +13,11 @@
 * [Iteration 5 - Produce Statistics](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Iteration-5-(Produce-Statistics))
 * [Last Iteration - Integration](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Integration)
 
+## Configuration and Quality Management ##
+
+* [Configuration Management](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Configuration-Management)
+* [Quality Management](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Quality-Management)
+
 ### Meetings
 
 * [Information](https://github.com/CarlosAlmRom/ISO2-2022-A05/wiki/Meetings)
