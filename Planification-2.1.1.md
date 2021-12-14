@@ -62,6 +62,11 @@ Finally, we have designed a calendar marking all the iterations in different col
 ![DECEMBER](https://i.ibb.co/gSz5vwL/December.png)
 ![CALENDAR KEY](https://i.ibb.co/swbPqGz/Key.png)
 
+In order to do the versioning of the different releases, classes or documentation of our project we are going to follow the following structure M.m.d:
+
+    Mayor(M): big changes.
+    Minor(m): creation, deletion or modification of methods or paragraphs.
+    Dispatch(d): small errors, bugs or misspellings.
 
 To consider:
 
