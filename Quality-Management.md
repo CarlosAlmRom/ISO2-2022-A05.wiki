@@ -69,8 +69,18 @@ flow, and letting the client to choose a proper value. Having only one test case
 
 **NOTE:**Even though we have said that the fault tolerance was the most important aspect taken, we have also defined the maturity grade of the project we are developing. We intend to make a delivery with a full scope of the project, so that under a normal operation, with no dellicate scenarios, and the normal flow of execution of the program, it should not fail, so the maturity grade would be very high. This grade will be numbered in detail after the final release, the first public release for the client.
 		  			
-					
-	
+## Tools used ##
+
+As a way of complimenting the quality we want to get, we have used some plugins from Maven. These plugins allow us to do testing in order to get at which stage of the coverage of the program we are, for example. The concrete plugins used are:
+
+First, we have used the plugin jUnit, a famous suite formed by several clases that allow us to test our project. In order to do proper tests to our project, and to control the regression tests, that are very useful when we have changed a concrete part (normally a module/method) because of some bug or whatever. With jUnit, we are able to determine the coverage of our project while making programs in order to test those modules, executed automatically. 
+
+Second, we have used a plugin called JaCoCo. JaCoCo runs as a Java agent. It's responsible for instrumenting the byte code while running the tests. JaCoCo drills into each instruction, and shows which lines are exercised during each test. JaCoCo is an actively developed line coverage tool, that is used to measure how many lines of our code are tested. As we can see what parts of the program we have tested, we can determine the coverage of what we have tested up to now.
+
+Third, we have used Surefire plugin. The Surefire Plugin is used during the test phase of the build lifecycle to execute the unit tests of an application. It generates reports in two different file formats Plain text files (.txt) XML files (.xml). We can think of it as the extension of JaCoCo, because Surefire allows to document all this tests in order to get a better trace of the testing coverage done.
+
+
+
 
 
 
