@@ -74,4 +74,11 @@ Everyone can see throughout the commits and the registry of all activity inside 
 
 Last, but not the least, it is important to document all changes done in the development while performing a new release of the program, in order to better understand the trace of our program, even more. Although Git and GitHub saves us a lot of time since we can see the changes that have taken part, while seeing a concrete commit, that allows us look for all changes done compared to the previous commits, it is also important to take into account non-software-related changes. As to put an example For changes related to schedule, design, way of working on the project, we will upload them inside the wiki called Meetings, where, apart from saying the milestones of the meeting, we would be saying these kind of changes that the whole team if needed. 
 
+## Tools used ##
+
+As of making every aspect we said into reality, we are using some tools:
+
+The first we are going to talk about, it has been mentioned previouly: we have been taught how to use Git and GitHub, to achieve a good management of the configuration. While looking at the slides provided and work in pairs about how to use it was a really good idea to do this. In my case I even read a eBook given by the professor called _Pro Git_, which was good to learn useful commands on UNIX systems.
+
+Another most important one is Maven, a tool to build software, manage dependencies, and to document the whole project we are currently developing. This allows us to make the development process with transparency between dependencies (if not found, Maven can automatically download it via the _pom.xml_ file), and to check the current state of a project easily. While following the slides provided while studiying the subject, we were able to install and use this tool. 
 
