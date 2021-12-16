@@ -19,4 +19,10 @@ The idea of working on teams may sound pretty fine and so, but it is more than t
 
 ## Alex Gaynetdinov
 
+Now that the laboratory is finished, I can say that it’s definitely not what I expected from the subject, but this is not in a negative way. The management of the team was way more formal than the usual team project we worked with during the past courses, with the scheduling of recurrent meetings, the issue assignation and the coordinated involvement of the members taking the main focus. It was an interesting learning experience, and I can see how this is more realistic and comparable to a real job. 
+
+All the project development and tools we learned are a necessary thing to know if we want to work in the software engineering field, and I am glad I know them now. Github for example is a surprisingly flexible and versatile tool for organization and collaboration that I wish I started using earlier (at least on a more basic level) for past projects, it would have made teamwork so much easier and more convenient.
+As a group, I think our coordination was decent with good involvement of each member. My mark for the group is 7, and my personal mark is 7.5.
+
+
 ## Álvaro Ruiz Roldán
