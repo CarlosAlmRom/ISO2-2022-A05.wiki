@@ -117,3 +117,13 @@ Now for the next meeting, the 15th December we have to close the following issue
 8. Also for the 16th December, for all the members, the final version will be upload.
 
 You can see the issues in the following [link](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues).
+
+# 16th December - 11th meeting
+
+Today meeting has been divided in three parts: 
+
+First, we have checked if all the issues regarding to testing and management have been done correctly and the members closed their respect issues, it can be checked it the closed issues [link](https://github.com/CarlosAlmRom/ISO2-2022-A05/issues?q=is%3Aissue+is%3Aclosed). 
+
+Second, we have created the pull request to merge the iterations in the master branch (main branch), all the iterations except the iteration 2 work correctly so this part have not the beta version of the project but is in the iteration2 branch, Álvaro Ruiz had this work and have not completed it. The unfinished pull request is the [following.](https://github.com/CarlosAlmRom/ISO2-2022-A05/pull/31).
+
+Then, Gonzalo Torres have created the Beta version and final version of the project and the corresponding issues have been closed and all the members have added the self-evaluation wiki section.
