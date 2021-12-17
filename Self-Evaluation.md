@@ -26,3 +26,9 @@ As a group, I think our coordination was decent with good involvement of each me
 
 
 ## Álvaro Ruiz Roldán
+
+At the begginig I though the project will be a hard work and finally it was, but not in the way I thought. I got some problems whichs makes me feel confused and burndened but with the help of my mates and studying what the teacher gives to us I could solve all of them.
+
+The development tools and the project we have used had given me a better aproach of what is the real work of a programer and also an importan think is that's makes me happy, because I realised I like this type of job. 
+
+To end as a group I think we worked very hard and the coordination was excellent, maybe It's not the better project but this project makes us learn a lot. Finally as a personal marck I get a problem I could not fix, although I tryed so hard, so I really think I don't deserve the same marck as my mates so to the project I think is a 7 or 8, and as a personal marck i think is a 6 or 6'5.
