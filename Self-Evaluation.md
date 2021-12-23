@@ -17,6 +17,10 @@ The idea of working on teams may sound pretty fine and so, but it is more than t
 
 ## Daniel Max Samson Samson
 
+At the beginning, I was quite lost about how to face the lab, even doing several mistakes where we deleted all files of the repository because we didn't know how it worked. But as we were doing the lab, we discovered the actual goal of the subject and we enjoyed it pretty much. Although, regarding the team work, we didn't do a bad job, it was a pretty sequential stuff, like everyone has its job, everyone works on its part and that's it. As a team, regarding actual teamwork, I think we deserve a 7 or 8.
+
+On the personal side, I think my perception of a software process has changed quite a lot, and although I knew there's a lot of procedures involved, actually now I feel like its a quite mechanical process. Each one does its part of the process and then, it moves on to the next one. Also, I feel like I've learnt quite a lot, like, for instance, how to properly use GitHub, and also, I felt like the laboratory project was just an excuse, what really matters is learning how to work as a team. I would give myself a 7, as I had my work done, but I didn't do an special emphasis on working as a team.
+
 ## Alex Gaynetdinov
 
 Now that the laboratory is finished, I can say that it’s definitely not what I expected from the subject, but this is not in a negative way. The management of the team was way more formal than the usual team project we worked with during the past courses, with the scheduling of recurrent meetings, the issue assignation and the coordinated involvement of the members taking the main focus. It was an interesting learning experience, and I can see how this is more realistic and comparable to a real job. 
